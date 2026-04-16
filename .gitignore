@@ -1,0 +1,29 @@
+# .NET
+bin/
+obj/
+*.db
+*.db-journal
+logs/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+appsettings.Development.json
+
+# Claude Code
+.claude/
